@@ -1,0 +1,31 @@
+# MVPs
+**Games**
+- Can be viewed by user and added to library
+- Click on a game to see reviews
+
+**Game Library (shelves)**
+- Logged in user's library of added games
+- Can create shelves and add games to it
+
+**Reviews**
+- Reviews display once you click on a game
+- Logged in users can create a review with a Title, Rating and Review Body 
+	
+**Play Status**
+- After clicking on a game page, there is a drop down
+- Drop down select options:  Want to play, currently playing, played
+
+
+
+## BONUS FEATURES
+**Search Across Multiple Models**
+
+	
+**Genre Tags**
+- bonus: add tags to games when adding to library
+- bonus: be able to use genre tags to search for games
+- bonus: display tags on games
+
+**Spoilers**
+- bonus: checkbox in a review to mark it as having spoilers
+- bonus: reviews marked as spoilers will display as collapsed and give a logged in user an option
