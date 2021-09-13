@@ -19,7 +19,7 @@
 
 ## BONUS FEATURES
 **Search Across Multiple Models**
-- Search games by different attributes
+- bonus: search games by different attributes
 	
 **Genre Tags**
 - bonus: add tags to games when adding to library
