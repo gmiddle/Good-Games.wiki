@@ -1,7 +1,7 @@
 # MVPs
 **Games**
 - Can be viewed by user and added to library
-- Click on a game to see reviews
+- Click on a game to see description, reviews/ratings, update play status
 
 **Game Library (shelves)**
 - Logged in user's library of added games
@@ -19,7 +19,7 @@
 
 ## BONUS FEATURES
 **Search Across Multiple Models**
-
+- Search games by different attributes
 	
 **Genre Tags**
 - bonus: add tags to games when adding to library
