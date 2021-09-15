@@ -13,7 +13,7 @@
 	
 **Play Status**
 - After clicking on a game page, there is a drop down
-- Drop down select options:  Want to play, currently playing, played
+- Drop down select options:  Want to play, currently playing, played, option for custom status (ex: yeah, no)
 
 
 
