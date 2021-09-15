@@ -4,10 +4,12 @@
 - Click on a game to see description, reviews/ratings, update play status
 
 **Game Library (shelves)**
+- CRUD
 - Logged in user's library of added games
 - Can create shelves and add games to it
 
 **Reviews**
+- CRUD
 - Reviews display once you click on a game
 - Logged in users can create a review with a Title, Rating and Review Body 
 	
