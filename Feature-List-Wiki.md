@@ -18,6 +18,10 @@
 
 
 ## BONUS FEATURES
+**Use API to bring in game info from Steam API**
+- bonus: Bring in API info to feed our seeder data
+- bonus: use API to bring in cover art
+
 **Search Across Multiple Models**
 - bonus: search games by different attributes
 	
