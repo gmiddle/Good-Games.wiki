@@ -1,6 +1,6 @@
 # Welcome to the group1_project_good-games wiki!
 
-Click this link to check out our hosted site!: (https://good-games-g1.herokuapp.com/)
+Click this link to check out our hosted site!: [CLICK ME](https://good-games-g1.herokuapp.com/)
 
 
 ## Group 1 - Good Games
